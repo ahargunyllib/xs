@@ -1,0 +1,16 @@
+# Go
+*.test
+*.out
+bin/
+
+# TypeScript
+node_modules/
+dist/
+
+# Local
+.DS_Store
+.env
+.claude/settings.local.json
+
+# Data written while running the projects
+data/
