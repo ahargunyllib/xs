@@ -14,89 +14,89 @@ Build stage 1 in order. After that, skip around freely, as long as the projects 
 
 Parsing, TCP and concurrency.
 
-- [ ] **JSON parser**: accepts valid JSON and explains what is wrong with the rest ([ref][cc-json])
-- [ ] **Load tester**: measures throughput and latency, and benchmarks the other projects ([ref][cc-load])
-- [ ] **HTTP server**: HTTP/1.1 straight on TCP ([ref][cc-web], [ref][crafters-http])
-- [ ] **Load balancer**: spreads HTTP traffic and survives a backend going down ([ref][cc-lb])
-- [ ] **Redis**: an in-memory store that works with the real `redis-cli` ([ref][cc-redis], [ref][crafters-redis])
-- [ ] **Rate limiter**: one accurate limit across many instances, stored in my Redis ([ref][cc-rate], [ref][bbg-rate])
-- [ ] **URL shortener**: short links behind my load balancer, cached in my Redis ([ref][cc-url], [ref][bbg-url])
+- [ ] **[JSON parser](https://github.com/ahargunyllib/xs/issues/1)**: accepts valid JSON and explains what is wrong with the rest ([ref][cc-json])
+- [ ] **[Load tester](https://github.com/ahargunyllib/xs/issues/2)**: measures throughput and latency, and benchmarks the other projects ([ref][cc-load])
+- [ ] **[HTTP server](https://github.com/ahargunyllib/xs/issues/3)**: HTTP/1.1 straight on TCP ([ref][cc-web], [ref][crafters-http])
+- [ ] **[Load balancer](https://github.com/ahargunyllib/xs/issues/4)**: spreads HTTP traffic and survives a backend going down ([ref][cc-lb])
+- [ ] **[Redis](https://github.com/ahargunyllib/xs/issues/5)**: an in-memory store that works with the real `redis-cli` ([ref][cc-redis], [ref][crafters-redis])
+- [ ] **[Rate limiter](https://github.com/ahargunyllib/xs/issues/6)**: one accurate limit across many instances, stored in my Redis ([ref][cc-rate], [ref][bbg-rate])
+- [ ] **[URL shortener](https://github.com/ahargunyllib/xs/issues/7)**: short links behind my load balancer, cached in my Redis ([ref][cc-url], [ref][bbg-url])
 
 ### 2. Data on disk
 
 Files, crashes and indexes.
 
-- [ ] **Compression tool**: Huffman coding that gives back the exact same file ([ref][cc-huffman])
-- [ ] **Bitcask**: a simple log-based key-value store, as a warm-up for the next one ([ref][cc-bitcask])
-- [ ] **Key-value database**: an LSM tree that keeps every confirmed write after a crash ([ref][bbg-kv])
-- [ ] **Git**: commits that the real `git` can read ([ref][cc-git], [ref][crafters-git])
-- [ ] **SQL database**: a B+tree with a small part of SQL on top ([ref][byo-db], [ref][crafters-sqlite])
-- [ ] **Object storage**: an S3-style server that works with the AWS CLI ([ref][bbg-s3])
+- [ ] **[Compression tool](https://github.com/ahargunyllib/xs/issues/8)**: Huffman coding that gives back the exact same file ([ref][cc-huffman])
+- [ ] **[Bitcask](https://github.com/ahargunyllib/xs/issues/9)**: a simple log-based key-value store, as a warm-up for the next one ([ref][cc-bitcask])
+- [ ] **[Key-value database](https://github.com/ahargunyllib/xs/issues/10)**: an LSM tree that keeps every confirmed write after a crash ([ref][bbg-kv])
+- [ ] **[Git](https://github.com/ahargunyllib/xs/issues/11)**: commits that the real `git` can read ([ref][cc-git], [ref][crafters-git])
+- [ ] **[SQL database](https://github.com/ahargunyllib/xs/issues/12)**: a B+tree with a small part of SQL on top ([ref][byo-db], [ref][crafters-sqlite])
+- [ ] **[Object storage](https://github.com/ahargunyllib/xs/issues/13)**: an S3-style server that works with the AWS CLI ([ref][bbg-s3])
 
 ### 3. Web and search
 
 Protocols, crawling and ranking.
 
-- [ ] **Memcached**: a simpler cache, to compare with my Redis ([ref][cc-memcached])
-- [ ] **DNS resolver**: finds an address starting from the root servers ([ref][cc-dns])
-- [ ] **Forward proxy**: fetches pages for a client, with HTTPS tunnels and a blocklist ([ref][cc-proxy])
-- [ ] **Uptime monitoring**: checks sites on a schedule and reports when one goes down ([ref][cc-uptime])
-- [ ] **Web crawler**: crawls politely and never fetches a page twice ([ref][bbg-crawler])
-- [ ] **Search engine**: an inverted index with ranked results ([ref][ir-book])
-- [ ] **Search autocomplete**: the top suggestions as you type ([ref][bbg-autocomplete])
+- [ ] **[Memcached](https://github.com/ahargunyllib/xs/issues/14)**: a simpler cache, to compare with my Redis ([ref][cc-memcached])
+- [ ] **[DNS resolver](https://github.com/ahargunyllib/xs/issues/15)**: finds an address starting from the root servers ([ref][cc-dns])
+- [ ] **[Forward proxy](https://github.com/ahargunyllib/xs/issues/16)**: fetches pages for a client, with HTTPS tunnels and a blocklist ([ref][cc-proxy])
+- [ ] **[Uptime monitoring](https://github.com/ahargunyllib/xs/issues/17)**: checks sites on a schedule and reports when one goes down ([ref][cc-uptime])
+- [ ] **[Web crawler](https://github.com/ahargunyllib/xs/issues/18)**: crawls politely and never fetches a page twice ([ref][bbg-crawler])
+- [ ] **[Search engine](https://github.com/ahargunyllib/xs/issues/19)**: an inverted index with ranked results ([ref][ir-book])
+- [ ] **[Search autocomplete](https://github.com/ahargunyllib/xs/issues/20)**: the top suggestions as you type ([ref][bbg-autocomplete])
 
 ### 4. AI
 
 Models, tools and agents.
 
-- [ ] **LLM chatbot**: streaming, history and a context limit ([ref][cc-chatbot])
-- [ ] **MCP server**: gives an AI agent tools it can call ([ref][cc-mcp])
-- [ ] **Coding agent**: a small Claude Code that reads, edits and runs code ([ref][crafters-claude])
+- [ ] **[LLM chatbot](https://github.com/ahargunyllib/xs/issues/21)**: streaming, history and a context limit ([ref][cc-chatbot])
+- [ ] **[MCP server](https://github.com/ahargunyllib/xs/issues/22)**: gives an AI agent tools it can call ([ref][cc-mcp])
+- [ ] **[Coding agent](https://github.com/ahargunyllib/xs/issues/23)**: a small Claude Code that reads, edits and runs code ([ref][crafters-claude])
 
 ### 5. Distributed systems
 
 Many machines, and what happens when one fails.
 
-- [ ] **Unique ID generator**: sortable IDs from many machines without a clash ([ref][bbg-id])
-- [ ] **Distributed cache**: consistent hashing across several nodes ([ref][bbg-hash])
-- [ ] **Message queue**: a log with topics, partitions and consumer groups ([ref][bbg-queue], [ref][crafters-kafka])
-- [ ] **Metrics system**: collects, stores and queries time series, with alerts ([ref][bbg-metrics])
-- [ ] **Raft**: leader election and a log that survives losing a node ([ref][raft-home])
+- [ ] **[Unique ID generator](https://github.com/ahargunyllib/xs/issues/24)**: sortable IDs from many machines without a clash ([ref][bbg-id])
+- [ ] **[Distributed cache](https://github.com/ahargunyllib/xs/issues/25)**: consistent hashing across several nodes ([ref][bbg-hash])
+- [ ] **[Message queue](https://github.com/ahargunyllib/xs/issues/26)**: a log with topics, partitions and consumer groups ([ref][bbg-queue], [ref][crafters-kafka])
+- [ ] **[Metrics system](https://github.com/ahargunyllib/xs/issues/27)**: collects, stores and queries time series, with alerts ([ref][bbg-metrics])
+- [ ] **[Raft](https://github.com/ahargunyllib/xs/issues/28)**: leader election and a log that survives losing a node ([ref][raft-home])
 
 ### 6. Products
 
 Whole products on top of the earlier projects.
 
-- [ ] **Leaderboard**: live ranks for many players ([ref][bbg-leaderboard])
-- [ ] **Realtime chat**: messages arrive in order, even after a reconnect ([ref][cc-chat], [ref][bbg-chat])
-- [ ] **Notification system**: sends through several channels, and retries until each message is out ([ref][bbg-notification])
-- [ ] **News feed**: fan-out on write and on read, compared ([ref][bbg-feed])
-- [ ] **Proximity service**: finds places near a location ([ref][bbg-proximity])
-- [ ] **Payment system**: never charges twice, and its ledger always balances ([ref][bbg-payment])
+- [ ] **[Leaderboard](https://github.com/ahargunyllib/xs/issues/29)**: live ranks for many players ([ref][bbg-leaderboard])
+- [ ] **[Realtime chat](https://github.com/ahargunyllib/xs/issues/30)**: messages arrive in order, even after a reconnect ([ref][cc-chat], [ref][bbg-chat])
+- [ ] **[Notification system](https://github.com/ahargunyllib/xs/issues/31)**: sends through several channels, and retries until each message is out ([ref][bbg-notification])
+- [ ] **[News feed](https://github.com/ahargunyllib/xs/issues/32)**: fan-out on write and on read, compared ([ref][bbg-feed])
+- [ ] **[Proximity service](https://github.com/ahargunyllib/xs/issues/33)**: finds places near a location ([ref][bbg-proximity])
+- [ ] **[Payment system](https://github.com/ahargunyllib/xs/issues/34)**: never charges twice, and its ledger always balances ([ref][bbg-payment])
 
 ### 7. Languages and tools
 
 Compilers and the terminal.
 
-- [ ] **Regex engine**: matches in linear time ([ref][go-regex])
-- [ ] **Template engine**: variables, loops, conditions and safe escaping ([ref][tiny-compiler])
-- [ ] **Interpreter**: a small programming language ([ref][crafters-interpreter])
-- [ ] **Language server**: errors, hover and go to definition for my language ([ref][cc-lsp])
-- [ ] **Shell**: pipes, redirects and job control ([ref][cc-shell], [ref][crafters-shell])
-- [ ] **Text editor**: edits files in the terminal, with undo and search ([ref][cc-editor])
+- [ ] **[Regex engine](https://github.com/ahargunyllib/xs/issues/35)**: matches in linear time ([ref][go-regex])
+- [ ] **[Template engine](https://github.com/ahargunyllib/xs/issues/36)**: variables, loops, conditions and safe escaping ([ref][tiny-compiler])
+- [ ] **[Interpreter](https://github.com/ahargunyllib/xs/issues/37)**: a small programming language ([ref][crafters-interpreter])
+- [ ] **[Language server](https://github.com/ahargunyllib/xs/issues/38)**: errors, hover and go to definition for my language ([ref][cc-lsp])
+- [ ] **[Shell](https://github.com/ahargunyllib/xs/issues/39)**: pipes, redirects and job control ([ref][cc-shell], [ref][crafters-shell])
+- [ ] **[Text editor](https://github.com/ahargunyllib/xs/issues/40)**: edits files in the terminal, with undo and search ([ref][cc-editor])
 
 ### 8. Deep dives
 
 User interfaces, the kernel, the network and the model.
 
-- [ ] **React**: rendering, reconciliation and hooks ([ref][pomb-react])
-- [ ] **Redux**: a predictable store that works with my React ([ref][zapier-redux])
-- [ ] **Web browser**: turns simple HTML and CSS into pixels ([ref][browser-book])
-- [ ] **Container runtime**: runs an isolated process with Linux namespaces and cgroups ([ref][cc-docker], [ref][infoq-container])
-- [ ] **Emulator**: runs programs made for another machine ([ref][chip8-guide])
-- [ ] **Firewall**: allows or drops packets by rule ([ref][crafters-firewall])
-- [ ] **TCP/IP stack**: from Ethernet frames to a working TCP connection ([ref][tcp-stack])
-- [ ] **Inference engine**: runs a small language model ([ref][crafters-inference])
+- [ ] **[React](https://github.com/ahargunyllib/xs/issues/41)**: rendering, reconciliation and hooks ([ref][pomb-react])
+- [ ] **[Redux](https://github.com/ahargunyllib/xs/issues/42)**: a predictable store that works with my React ([ref][zapier-redux])
+- [ ] **[Web browser](https://github.com/ahargunyllib/xs/issues/43)**: turns simple HTML and CSS into pixels ([ref][browser-book])
+- [ ] **[Container runtime](https://github.com/ahargunyllib/xs/issues/44)**: runs an isolated process with Linux namespaces and cgroups ([ref][cc-docker], [ref][infoq-container])
+- [ ] **[Emulator](https://github.com/ahargunyllib/xs/issues/45)**: runs programs made for another machine ([ref][chip8-guide])
+- [ ] **[Firewall](https://github.com/ahargunyllib/xs/issues/46)**: allows or drops packets by rule ([ref][crafters-firewall])
+- [ ] **[TCP/IP stack](https://github.com/ahargunyllib/xs/issues/47)**: from Ethernet frames to a working TCP connection ([ref][tcp-stack])
+- [ ] **[Inference engine](https://github.com/ahargunyllib/xs/issues/48)**: runs a small language model ([ref][crafters-inference])
 
 A project is done when it passes its acceptance tests and its README covers how it works, its trade-offs, its benchmarks and what it does not handle.
 
